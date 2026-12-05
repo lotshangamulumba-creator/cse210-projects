@@ -15,7 +15,7 @@ class Activity
     public void DisplayStartingMessage()
     {
         Console.Clear();
-        Console.WriteLine($"Welcome to the {_name} Activity.\n");
+        Console.WriteLine($"Welcome to the {_name} Activity\n");
         Console.WriteLine(_description);
 
         while (true)
@@ -25,18 +25,18 @@ class Activity
             {
                 break;
             }
-            Console.WriteLine("Please enter a positive whole number.");
+            Console.WriteLine("Please enter a positive whole number");
         }
 
-        Console.WriteLine("\nGet ready...");
+        Console.WriteLine("\nGet ready!");
         ShowSpinner(3);
     }
 
     public void DisplayEndingMessage()
     {
-        Console.WriteLine("\nWell done!!");
+        Console.WriteLine("\nWell done!!!");
         ShowSpinner(2);
-        Console.WriteLine($"\nYou have completed {_duration} seconds of the {_name} Activity.");
+        Console.WriteLine($"\nYou have completed {_duration} seconds of the {_name} Activity!");
         ShowSpinner(3);
     }
 

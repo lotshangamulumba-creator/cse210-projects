@@ -31,7 +31,7 @@ class Program
                 case "4":
                     break;
                 default:
-                    Console.WriteLine("Please enter a number from 1 to 4.");
+                    Console.WriteLine("Please enter a number from 1 to 4");
                     break;
             }
         }

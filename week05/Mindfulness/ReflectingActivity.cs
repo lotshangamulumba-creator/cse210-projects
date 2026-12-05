@@ -6,7 +6,7 @@ class ReflectingActivity : Activity
     public ReflectingActivity()
         : base(
             "Reflection",
-            "This activity will help you reflect on times in your life when you have shown strength and resilience.")
+            "This activity will help you reflect on times in your life when you have shown strength and resilience")
     {
         _prompts = new List<string>
         {
@@ -55,7 +55,7 @@ class ReflectingActivity : Activity
 
         Console.WriteLine("\nConsider the following prompt:");
         Console.WriteLine($"\n--- {GetRandomPrompt()} ---");
-        Console.WriteLine("\nTake a moment to think about it.");
+        Console.WriteLine("\nTake a moment to think about it");
         PauseForSeconds(Math.Min(5, GetRemainingSeconds(endTime)));
 
         if (DateTime.Now >= endTime)
@@ -63,7 +63,7 @@ class ReflectingActivity : Activity
             return;
         }
 
-        Console.WriteLine("Now ponder on each of the following questions as they relate to this experience.");
+        Console.WriteLine("Now ponder on each of the following questions as they relate to this experience");
     }
 
     public void DisplayQuestions(DateTime endTime)
