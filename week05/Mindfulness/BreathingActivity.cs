@@ -9,5 +9,23 @@ class BreathingActivity : Activity
 
     public void Run()
     {
+        DisplayStartingMessage();
+
+        DateTime endTime = DateTime.Now.AddSeconds(Duration);
+        while (DateTime.Now < endTime)
+        {
+            Console.Write("Breathe in...");
+            ShowCountDown(Math.Min(5, GetRemainingSeconds(endTime)));
+            Console.WriteLine();
+
+            if (DateTime.Now < endTime)
+            {
+                Console.Write("Breathe out...");
+                ShowCountDown(Math.Min(5, GetRemainingSeconds(endTime)));
+                Console.WriteLine();
+            }
+        }
+
+        DisplayEndingMessage();
     }
 }

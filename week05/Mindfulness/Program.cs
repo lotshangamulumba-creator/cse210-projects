@@ -1,5 +1,7 @@
 class Program
 {
+    // Creative enhancement: each activity keeps its session within the selected time,
+    // including breathing cycles, reflection pauses, and listing responses.
     static void Main(string[] args)
     {
         string choice = "";
